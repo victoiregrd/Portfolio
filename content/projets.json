@@ -1,7 +1,6 @@
 {
   "projets": [
     {
-      "modele": "classique",
       "titre": "Affiche de concert",
       "sousTitre": "Bruno Mars",
       "texte": "**Brief :** créer une affiche de concert sur l'artiste de notre choix, au format A3 paysage.",
@@ -19,10 +18,10 @@
       "inverse": false,
       "alt": "Affiche du concert de Bruno Mars au Stade de France",
       "altSituation": "Affiche Bruno Mars dans le métro",
-      "id": "p01"
+      "id": "p01",
+      "modele": "classique"
     },
     {
-      "modele": "avantApres",
       "titre": "Couverture de magazine",
       "sousTitre": "Vogue",
       "texte": "**Brief :** retoucher une photo puis la mettre en page à la manière du magazine *Vogue*.",
@@ -46,10 +45,10 @@
       "inverse": true,
       "altAvant": "Photo d'origine, avant",
       "altApres": "Couverture Vogue, après",
-      "id": "p02"
+      "id": "p02",
+      "modele": "avantApres"
     },
     {
-      "modele": "classique",
       "titre": "Affiche publicitaire",
       "sousTitre": "Carte collection",
       "texte": "**Brief :** créer une affiche publicitaire pour une carte bancaire de collection, sur le film ou le jeu vidéo de notre choix.",
@@ -67,10 +66,10 @@
       "inverse": false,
       "alt": "Affiche carte collection Mario Bros",
       "altSituation": "Affiche Mario Bros en situation",
-      "id": "p03"
+      "id": "p03",
+      "modele": "classique"
     },
     {
-      "modele": "classique",
       "titre": "Affiche typographique",
       "sousTitre": "Zimoun",
       "texte": "**Brief :** concevoir une affiche typographique sur l'artiste Zimoun pour la promotion d'une exposition à venir.\n\nZimoun est un artiste qui travaille sur le rythme, la répétition, et avec des matériaux comme le bois, le métal, l'aluminium…",
@@ -89,10 +88,10 @@
       "motFond": "ZIMOUN",
       "alt": "Affiche typographique Zimoun",
       "altSituation": "Affiche Zimoun imprimée",
-      "id": "p04"
+      "id": "p04",
+      "modele": "classique"
     },
     {
-      "modele": "kaathoon",
       "titre": "Kaathoon",
       "v1": {
         "titreCarte": "Kaathoon V1",
@@ -172,10 +171,10 @@
         "altGrille": "Kaathoon V2, planche d'identité",
         "id": "p06"
       },
-      "id": "p05"
+      "id": "p05",
+      "modele": "kaathoon"
     },
     {
-      "modele": "klear",
       "titre": "Klear",
       "sousTitre": "Concept éco",
       "texte": "**Brief :** créer un concept axé sur l'écologie et la préservation de l'eau.\n\nJ'ai conçu Klear : une gourde innovante qui rend n'importe quelle eau potable instantanément grâce à une double filtration (filtre mécanique et pastille purificatrice).\n\n**Le K** : le potassium, molécule présente dans l'eau, présenté comme une case du tableau périodique avec l'année de création de la marque. Logo décliné en S, M et L.",
@@ -197,10 +196,10 @@
       "phraseEmoji": "regarde les bulles !",
       "inverse": false,
       "alt": "Logo Klear et déclinaisons",
-      "id": "p07"
+      "id": "p07",
+      "modele": "klear"
     },
     {
-      "modele": "allumettes",
       "titre": "Packaging",
       "sousTitre": "Boîte d'allumettes",
       "texte": "**Brief :** concevoir une boîte d'allumettes pour le restaurant de notre choix en reprenant l'identité visuelle de la marque.\n\n**Patrons** : les mascottes revisitées avec des allumettes à la place de la paille et des frites ; le menu du fast-food caché dans le tiroir.",
@@ -217,10 +216,10 @@
       "couleur": "peche",
       "inverse": true,
       "alt": "Boîte d'allumettes, photos",
-      "id": "p08"
+      "id": "p08",
+      "modele": "allumettes"
     },
     {
-      "modele": "aparte",
       "titre": "Aparté",
       "sousTitre": "Chocolat",
       "texte": "**Brief :** imaginer et concevoir l'identité visuelle et les supports de communication d'une marque de chocolat fictive.\n\n**Mon concept :** une tablette qui allie détente et créativité, par ses ingrédients relaxants et son packaging qui révèle un mandala à l'ouverture : un concept d'art-thérapie.",
@@ -285,7 +284,43 @@
       "couleur": "lilas",
       "phraseEmoji": "choisis ta saveur ♡",
       "altLogo": "Logo Aparté",
-      "id": "p09"
+      "id": "p09",
+      "modele": "aparte"
+    },
+    {
+      "titre": "1 nom 3 logos",
+      "sousTitre": "Restaurant grecque",
+      "texte": "1 NOM, 3 LOGOS : un même restaurant, trois identités visuelles ! 🇬🇷\n\nDans le cadre d’un projet d’école, j’ai travaillé sur la création de l’identité visuelle d’un restaurant grec décliné en trois concepts : streetfood, bistrot et gastronomique.\n\nL’objectif ? Partir d’un seul et même nom, \"Kefi\", et imaginer trois univers graphiques différents, chacun adapté à son positionnement et à son ambiance :\n\n🥙 Streetfood : une identité forte, audacieuse et impactante.\n🍷 Bistrot : une approche plus spontanée, conviviale et accessible.\n✨ Gastronomique : une identité élégante, épurée et raffinée.\n\nCet exercice m’a permis d’explorer différentes approches typographiques et de réfléchir à la manière dont un logo peut traduire l’univers d'une marque.",
+      "outils": [
+        "illustrator"
+      ],
+      "image": "assets/uploads/capture-d-ecran-2026-11-28-a-14-08-57.png",
+      "galerie": [
+        {
+          "image": "assets/uploads/logo-kefi-streetfood.png",
+          "legende": "Street Food"
+        },
+        {
+          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-09-03-58.png"
+        },
+        {
+          "image": "assets/uploads/logo-kefi-bistrot.png",
+          "legende": "Bistrot"
+        },
+        {
+          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-09-06-26.png"
+        },
+        {
+          "image": "assets/uploads/logo-kefi-gastronomique.png",
+          "legende": "Gastronomique"
+        },
+        {
+          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-09-07-46.png"
+        }
+      ],
+      "couleur": "lilas",
+      "inverse": false,
+      "modele": "projet"
     }
   ]
 }
