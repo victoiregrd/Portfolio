@@ -321,6 +321,22 @@
       "couleur": "lilas",
       "inverse": false,
       "modele": "projet"
+    },
+    {
+      "titre": "Affiche Postmodernisme",
+      "texte": "Affiche Postmodernisme : Festival des Formes\n\nDans le cadre d’un projet scolaire, j’ai réalisé une affiche pour le Festival des Formes, autour d’un thème imposé : le postmodernisme.\n\nL’objectif était de mettre en page des textes et informations prédéfinis, tout en développant une direction artistique personnelle inspirée des codes de ce mouvement.\n\nPour cette affiche, j’ai choisi de jouer avec :\n\nDes couleurs contrastées : jaune vif, rouge et noir.\n\nUne typographie imposante et des compositions asymétriques.\n\nUn travail de collage mêlant photographie, trames et éléments graphiques.\n\nUne superposition de formes et de textures pour créer du rythme et de la dynamique.\n\nJ’ai voulu créer une affiche expressive, audacieuse et volontairement déstructurée, où les différents éléments dialoguent entre eux.\n\nUn projet qui m’a permis d’explorer une nouvelle approche de la composition graphique et de sortir de mes habitudes créatives !",
+      "outils": [
+        "Photoshop"
+      ],
+      "image": "assets/uploads/affiche-festival-des-formes.png",
+      "imageSituation": "assets/uploads/capture-d-ecran-2026-12-01-a-09-46-34.png",
+      "couleur": "peche",
+      "boutonImage": "L'affiche",
+      "boutonSituation": "En situation",
+      "portrait": false,
+      "inverse": false,
+      "motFond": "POSTMODERNISME",
+      "modele": "classique"
     }
   ]
 }
