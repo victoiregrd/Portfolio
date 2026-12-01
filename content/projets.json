@@ -312,6 +312,27 @@
       "inverse": false,
       "motFond": "POSTMODERNISME",
       "modele": "classique"
+    },
+    {
+      "titre": "Refonte Logo",
+      "sousTitre": "Haribo",
+      "texte": "Brief : Dans le cadre d’un projet de design graphique, j’ai imaginé un repositionnement de la marque Haribo sur le marché des compléments alimentaires sous forme de gummies.\nL’objectif : conserver l’identité gourmande et accessible de la marque tout en lui apportant une image plus mature, douce et moderne, adaptée aux nouvelles attentes des consommateurs.\n\nMes réalisations :\n• Refonte du logo et évolution de la palette de couleurs\n• Création de packagings pour des gummies bien-être\n• Réalisation de mock-ups pour illustrer cette nouvelle identité\n\nÀ travers ce projet, j’ai exploré la manière dont le design graphique peut faire évoluer l’image d’une marque tout en préservant son ADN.",
+      "outils": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "image": "assets/uploads/logo-haribo-sans-fond.png",
+      "galerie": [
+        {
+          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-10-14-15.png"
+        },
+        {
+          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-10-15-09.png"
+        }
+      ],
+      "couleur": "rose",
+      "inverse": false,
+      "modele": "projet"
     }
   ]
 }
