@@ -175,31 +175,6 @@
       "modele": "kaathoon"
     },
     {
-      "titre": "Klear",
-      "sousTitre": "Concept éco",
-      "texte": "**Brief :** créer un concept axé sur l'écologie et la préservation de l'eau.\n\nJ'ai conçu Klear : une gourde innovante qui rend n'importe quelle eau potable instantanément grâce à une double filtration (filtre mécanique et pastille purificatrice).\n\n**Le K** : le potassium, molécule présente dans l'eau, présenté comme une case du tableau périodique avec l'année de création de la marque. Logo décliné en S, M et L.",
-      "outils": [
-        "Illustrator",
-        "InDesign",
-        "Photoshop",
-        "Procreate"
-      ],
-      "image": "assets/img/klear-logo.jpg",
-      "galerie": [
-        {
-          "image": "assets/img/klear-gourde.jpg",
-          "alt": "Gourde Klear, filtre et packaging des pastilles"
-        }
-      ],
-      "vignette": "assets/vignettes/p07.webp",
-      "couleur": "ciel",
-      "phraseEmoji": "regarde les bulles !",
-      "inverse": false,
-      "alt": "Logo Klear et déclinaisons",
-      "id": "p07",
-      "modele": "klear"
-    },
-    {
       "titre": "Packaging",
       "sousTitre": "Boîte d'allumettes",
       "texte": "**Brief :** concevoir une boîte d'allumettes pour le restaurant de notre choix en reprenant l'identité visuelle de la marque.\n\n**Patrons** : les mascottes revisitées avec des allumettes à la place de la paille et des frites ; le menu du fast-food caché dans le tiroir.",
@@ -290,7 +265,7 @@
     {
       "titre": "1 nom 3 logos",
       "sousTitre": "Restaurant grecque",
-      "texte": "1 NOM, 3 LOGOS : un même restaurant, trois identités visuelles ! \n\nDans le cadre d’un projet d’école, j’ai travaillé sur la création de l’identité visuelle d’un restaurant grec décliné en trois concepts : streetfood, bistrot et gastronomique.\n\nL’objectif ? Partir d’un seul et même nom, \"Kefi\", et imaginer trois univers graphiques différents, chacun adapté à son positionnement et à son ambiance :\n\n🥙 Streetfood : une identité forte, audacieuse et impactante.\n🍷 Bistrot : une approche plus spontanée, conviviale et accessible.\n✨ Gastronomique : une identité élégante, épurée et raffinée.\n\nCet exercice m’a permis d’explorer différentes approches typographiques et de réfléchir à la manière dont un logo peut traduire l’univers d'une marque.",
+      "texte": "Brief : Dans le cadre d’un projet d’école, j’ai travaillé sur la création de l’identité visuelle d’un restaurant grec décliné en trois concepts : streetfood, bistrot et gastronomique.\n\nL’objectif ? Partir d’un seul et même nom, \"Kefi\", et imaginer trois univers graphiques différents, chacun adapté à son positionnement et à son ambiance :\n\n🥙 Streetfood : une identité forte, audacieuse et impactante.\n🍷 Bistrot : une approche plus spontanée, conviviale et accessible.\n✨ Gastronomique : une identité élégante, épurée et raffinée.\n\nCet exercice m’a permis d’explorer différentes approches typographiques et de réfléchir à la manière dont un logo peut traduire l’univers d'une marque.",
       "outils": [
         "illustrator"
       ],
