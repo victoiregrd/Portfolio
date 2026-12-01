@@ -175,26 +175,6 @@
       "modele": "kaathoon"
     },
     {
-      "titre": "Packaging",
-      "sousTitre": "Boîte d'allumettes",
-      "texte": "**Brief :** concevoir une boîte d'allumettes pour le restaurant de notre choix en reprenant l'identité visuelle de la marque.\n\n**Patrons** : les mascottes revisitées avec des allumettes à la place de la paille et des frites ; le menu du fast-food caché dans le tiroir.",
-      "outils": [
-        "Illustrator"
-      ],
-      "image": "assets/img/allumettes-photos.jpg",
-      "galerie": [
-        {
-          "alt": "Patrons de la boîte d'allumettes"
-        }
-      ],
-      "vignette": "assets/vignettes/p08.webp",
-      "couleur": "peche",
-      "inverse": true,
-      "alt": "Boîte d'allumettes, photos",
-      "id": "p08",
-      "modele": "allumettes"
-    },
-    {
       "titre": "Aparté",
       "sousTitre": "Chocolat",
       "texte": "**Brief :** imaginer et concevoir l'identité visuelle et les supports de communication d'une marque de chocolat fictive.\n\n**Mon concept :** une tablette qui allie détente et créativité, par ses ingrédients relaxants et son packaging qui révèle un mandala à l'ouverture : un concept d'art-thérapie.",
@@ -321,10 +301,10 @@
         "Photoshop",
         "Illustrator"
       ],
-      "image": "assets/uploads/logo-haribo-sans-fond.png",
+      "image": "assets/uploads/capture-d-ecran-2026-12-01-a-10-14-15.png",
       "galerie": [
         {
-          "image": "assets/uploads/capture-d-ecran-2026-12-01-a-10-14-15.png"
+          "image": "assets/uploads/logo-haribo-sans-fond.png"
         },
         {
           "image": "assets/uploads/capture-d-ecran-2026-12-01-a-10-15-09.png"
